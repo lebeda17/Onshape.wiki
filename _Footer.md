@@ -1,1 +1,1 @@
-Dobrý den, tato Wiki je přeložená oficiální dokumentace k programu [Onshape](https://www.onshape.com/en/). Zde je [odkaz](https://cad.onshape.com/help/Content/EnterpriseHelp/Content/home.htm) na originální dokumentaci.
+Tato Wiki je přeložená oficiální dokumentace k programu [Onshape](https://www.onshape.com/en/). Zde je [odkaz](https://cad.onshape.com/help/Content/EnterpriseHelp/Content/home.htm) na originální dokumentaci.
