@@ -1,1 +1,1 @@
-Welcome to the Onshape wiki!
+Vítejte na přeložené dokumentaci k programu Onshape.
